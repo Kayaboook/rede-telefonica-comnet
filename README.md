@@ -70,7 +70,7 @@ A ligação mais carregada é a que sai para o resto do país, com cerca de 182 
 | [`simulacao/`](simulacao) | Modelo da rede, para abrir no COMNET III (`.c3`) |
 | [`dimensionamento/`](dimensionamento) | Folha de cálculo com os 42 fluxos, a matriz de encaminhamento e os circuitos |
 | [`relatorio/`](relatorio/relatorio.pdf) | Relatório completo, com a configuração passo a passo e as probabilidades de Poisson |
-| [`docs/enunciado.md`](docs/enunciado.md) | Resumo do que era pedido |
+| [`docs/enunciado.md`](docs/enunciado.md) | Resumo do que era pedido e enunciado original |
 
 ## Contexto
 

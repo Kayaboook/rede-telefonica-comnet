@@ -22,3 +22,5 @@ Resumo do enunciado do Projeto 1, escrito por palavras próprias.
 4. Ajustar a rede sem a sobredimensionar.
 5. Calcular quatro probabilidades de chegada de chamadas ao hospital e à saída nacional.
 6. Relacionar o trabalho com os dados da ANACOM sobre o telefone fixo.
+
+Enunciado original: [enunciado-projeto-1.pdf](enunciado-projeto-1.pdf). É da autoria do docente Hugo Marques e está aqui com a sua autorização.
